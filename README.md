@@ -1,6 +1,4 @@
-## Halo aku alviyan 👋
-
-![kny](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDZxbGxzZDdtcHZubzJkOHRocXpjamJwMWN1dThuOGUzNWt4bjUxNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Z9JtPniLKdNzPjsEn6/giphy.gif)
+![Banner](aset/github-header-banner.png)
 
 
 
