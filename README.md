@@ -1,4 +1,12 @@
-## Hi there 👋
+## Halo aku alviyan 👋
+
+![kny](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDZxbGxzZDdtcHZubzJkOHRocXpjamJwMWN1dThuOGUzNWt4bjUxNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Z9JtPniLKdNzPjsEn6/giphy.gif)
+
+
+
+
+
+
 
 <!--
 **alvynf/alvynf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
