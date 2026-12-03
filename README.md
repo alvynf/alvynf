@@ -6,7 +6,7 @@
 </div>
 
 
-<img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ODFyb2t1aWt6dTZyeThraTN6ajllY3kydHA5bTJrMGtrNjVzenRndSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/n0rfrF9tCbXEVdue5J/giphy.gif"  />
+<img data-importer="image" align="right" height="250" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZGFnOTU1ZnBpeWozdHN1NGJqNmY5OGdtM2I2OTNkaWVmdTlldDk5dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/y4nk5bgwpWL6T5Ax9y/giphy.gif"  />
 
 
 <h4>📚 Learning & Exploring</h4>
