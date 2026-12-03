@@ -2,6 +2,7 @@
 
 <div data-importer="stats" align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=alvynf&show_icons=true&theme=dracula&hide_border=false" height="150" alt="Alvi's GitHub Stats" />
+  <br />
   <img src="https://raw.githubusercontent.com/alvynf/alvynf/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph" />
 </div>
 
