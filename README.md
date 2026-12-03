@@ -1,8 +1,8 @@
 ![Banner](aset/github-header-banner.png)
 
 <div data-importer="stats" align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=alvynf&show_icons=true&bg_color=0d1117&title_color=facc15&text_color=f3f4f6&icon_color=facc15&border_color=30363d&ring_color=facc15&hide_border=false&card_width=450" height="148" alt="Alvi's GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/alvynf/alvynf/languages-output/languages.svg?v=4" height="148" alt="languages graph" />
+  <img src="https://github-stats-extended.vercel.app/api?username=alvynf&show_icons=true&bg_color=0d1117&title_color=facc15&text_color=f3f4f6&icon_color=facc15&border_color=30363d&ring_color=facc15&hide_border=false&card_width=450" height="150" alt="Alvi's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alvynf&layout=compact&langs_count=5&bg_color=0d1117&title_color=facc15&text_color=f3f4f6&border_color=30363d&hide_border=false&card_width=350" height="150" alt="Most Used Languages" />
 </div>
 
 
