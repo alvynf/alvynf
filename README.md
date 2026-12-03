@@ -1,17 +1,15 @@
 ![Banner](aset/github-header-banner.png)
 
 <div data-importer="stats" align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=alvynf&show_icons=true&theme=dracula&hide_border=false&card_width=450" width="49%" alt="Alvi's GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/alvynf/alvynf/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=450&langs_count=5&theme=dracula&hide_border=false" width="49%" alt="languages graph" />
+  <img src="https://github-stats-extended.vercel.app/api?username=alvynf&show_icons=true&bg_color=0d1117&title_color=facc15&text_color=f3f4f6&icon_color=facc15&border_color=30363d&ring_color=facc15&hide_border=false&card_width=450" width="49%" alt="Alvi's GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/alvynf/alvynf/languages-output/languages.svg" width="49%" alt="languages graph" />
 </div>
 
-###
 
 <img data-importer="image" align="right" height="150" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ODFyb2t1aWt6dTZyeThraTN6ajllY3kydHA5bTJrMGtrNjVzenRndSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/n0rfrF9tCbXEVdue5J/giphy.gif"  />
 
-###
 
-<h4>🌱 Learning & Exploring</h4>
+<h4>📚 Learning & Exploring</h4>
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />
   <img width="12" />
@@ -38,13 +36,11 @@
   </a>
 </div>
 
-###
 
 <br clear="both">
 
 <img data-importer="snake" src="https://raw.githubusercontent.com/alvynf/alvynf/snake-output/snake.svg" alt="Snake animation" />
 
-###
 
 <!--
 **alvynf/alvynf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
