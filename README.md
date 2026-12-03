@@ -22,20 +22,11 @@
 
 <h4>🌐 Find Me On</h4>
 <div data-importer="socials" align="left">
-  <a href="https://www.instagram.com/alvynf_" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="47" height="35" alt="instagram logo" />
-  </a>
-  <a href="https://discord.com/users/1337069705768210505" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="47" height="35" alt="discord logo" />
-  </a>
-  <a href="https://www.linkedin.com/in/alviyanto-nur-fajri-8a83b8366" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="47" height="35" alt="linkedin logo" />
-  </a>
-  <a href="https://open.spotify.com/user/31pndb3disok6oh2xnq4cz6nrpoy?si=56b8ce302f4447cb" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/spotify/default.svg" width="47" height="35" alt="spotify logo" />
-  </a>
+  <a href="https://www.instagram.com/alvynf_" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="47" height="35" alt="instagram logo" /></a>
+  <a href="https://discord.com/users/1337069705768210505" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="47" height="35" alt="discord logo" /></a>
+  <a href="https://www.linkedin.com/in/alviyanto-nur-fajri-8a83b8366" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="47" height="35" alt="linkedin logo" /></a>
+  <a href="https://open.spotify.com/user/31pndb3disok6oh2xnq4cz6nrpoy?si=56b8ce302f4447cb" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/spotify/default.svg" width="47" height="35" alt="spotify logo" /></a>
 </div>
-
 
 <br clear="both">
 
