@@ -1,6 +1,7 @@
 ![Banner](aset/github-header-banner.png)
 
-
+##### 📚 Learning & Exploring
+[![Learning](https://skillicons.dev/icons?i=java,html,css,js&theme=light)](https://skillicons.dev)
 
 
 
