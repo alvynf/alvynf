@@ -1,14 +1,12 @@
 name: Generate languages card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
-
+  schedule:
+    - cron: "0 */12 * * *"
   workflow_dispatch:
-
   push:
     branches:
-    - main
+      - main
 
 jobs:
   generate:
@@ -21,11 +19,10 @@ jobs:
       - name: generate languages.svg
         uses: readme-tools/github-readme-stats-action@v1
         with:
-        card: top-langs
-        options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=340&langs_count=5&bg_color=0d1117&title_color=facc15&text_color=f3f4f6&border_color=30363d&hide_border=false
-        path: dist/languages.svg
-        token: ${{ secrets.GITHUB_TOKEN }}
-
+          card: top-langs
+          options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=340&langs_count=5&bg_color=0d1117&title_color=facc15&text_color=f3f4f6&border_color=30363d&hide_border=false
+          path: dist/languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: push languages.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
