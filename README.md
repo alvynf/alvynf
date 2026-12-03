@@ -11,7 +11,7 @@
 
 ###
 
-<h5>🌱 Learning & Exploring</h5>
+<h4>🌱 Learning & Exploring</h4>
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo" />
   <img width="12" />
@@ -22,7 +22,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo" />
 </div>
 
-<h5>🌐 Find Me On</h5>
+<h4>🌐 Find Me On</h4>
 <div data-importer="socials" align="left">
   <a href="https://www.instagram.com/alvynf_" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="47" height="35" alt="instagram logo" />
